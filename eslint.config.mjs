@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Standalone DeepSeek Harness plugin project (own package.json/toolchain,
+    // its client bundle uses the DSH ModuleLoader factory format, so Next.js's
+    // app rules do not apply here).
+    "plugins/**",
   ]),
 ]);
 

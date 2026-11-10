@@ -1,0 +1,8 @@
+# dsh-session-stats bundle patch: mount the plugin into a DSH profile.
+#
+# Installing the package (`dsh plugin --profile <name> add <path-or-spec>`) makes the
+# plugin manager append this bundle to dsh.profile.bundles; the bundle patch then
+# inserts the plugin row below. No manual cordis.patch.yml edit is needed.
+- insert:
+    - id: dsh-session-stats
+      name: 'dsh-session-stats'
